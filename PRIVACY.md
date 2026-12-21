@@ -6,4 +6,4 @@ If you choose Copy, Save, or Share, iOS sends the content only to the destinatio
 
 Last updated: July 12, 2026
 
-Contact: for general privacy questions, open an issue at https://github.com/saagpatel/Redact/issues. Do not post anything private or security-sensitive in an issue; contact the maintainer privately through the GitHub profile at https://github.com/saagpatel, as SECURITY.md describes.
+Contact: for general privacy questions, open an issue at https://github.com/saagpatel/Redact/issues. For anything private or confidential, use the private reporting form at https://github.com/saagpatel/Redact/security/advisories/new, which only the maintainer can read.
