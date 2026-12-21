@@ -6,4 +6,4 @@ If you choose Copy, Save, or Share, iOS sends the content only to the destinatio
 
 Last updated: July 12, 2026
 
-Contact: for general privacy questions, open an issue at https://github.com/saagpatel/Redact/issues. For anything private or confidential, use the private reporting form at https://github.com/saagpatel/Redact/security/advisories/new. Reports sent there are not public; they are visible only to the repository's maintainers and anyone they invite to the report.
+Contact: for general privacy questions, open an issue at https://github.com/saagpatel/Redact/issues. For a confidential question or a suspected vulnerability, use the private reporting form at https://github.com/saagpatel/Redact/security/advisories/new. A report there starts private, visible only to the repository's maintainers and anyone they invite to it. If it concerns a security vulnerability, the maintainer may later publish an advisory about it; personal details from your report are removed before anything is published.
