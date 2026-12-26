@@ -134,4 +134,4 @@ Use this context plus the README and supporting docs to resume the next active t
 <!-- secondbrain-breadcrumb -->
 ## SecondBrain knowledge vault
 
-Prior lessons, decisions, and context for this project live in SecondBrain at `wiki/maps/projects/redact.md`. The whole vault is searchable via the `engraph` MCP — query it for this project + its stack before non-trivial work.
+Prior lessons, decisions, and context for this project live in SecondBrain at `wiki/maps/projects/redact.md`. Read the map directly. If the shared Bridge MCP is available, search it for previous work on this project or its stack. Verify current behavior in the checkout.
